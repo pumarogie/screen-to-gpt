@@ -1,1 +1,5 @@
 venv/
+
+.env
+screenshot.png
+__pycache__/
